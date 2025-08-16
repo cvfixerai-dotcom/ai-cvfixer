@@ -1,0 +1,11 @@
+# Ignore all real env files everywhere in the monorepo
+**/.env
+**/.env.local
+**/.env.*.local
+**/.env.development
+**/.env.production
+**/.env.test
+**/.env.*     # catch any custom variants
+
+# But DO commit example files (safe placeholders)
+!**/.env.example
